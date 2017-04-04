@@ -14,7 +14,6 @@ Se identifican las siguientes posibles historias de usuarios:
 | User Logueado | Cambiar informacion personal	        |
 | User Logueado | Postularme como gaucho	            |
 | User Logueado | Ver un favor en particular	        |
-| User Logueado | Retirarse	                            |
 | User Logueado | Reportar favor	                    |
 | Solicitante	| Responder una pregunta de mi favor    |
 | Solicitante   | Ver los gauchos	                    |
@@ -24,6 +23,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | Solicitante   | Eliminar una pregunta	                |
 | Solicitante con gaucho    | Calificar al gaucho	    |
 | Solicitante con gaucho    | Cambiar de gaucho	        |
+| Gaucho            | Retirarse	                            |
 | Gaucho	    | Calificar al solicitante	            |
 | Administrador	| Bloquear Usuario	                    |
 | Administrador | CRUD Categoria	                    |
