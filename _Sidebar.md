@@ -2,21 +2,21 @@
 **[Home](https://github.com/unagauchada/software-engineering/wiki)**
 
 **[Documentación](https://github.com/unagauchada/software-engineering/wiki/Documentación)**
-*[API](https://github.com/unagauchada/software-engineering/wiki/API)*
+* [API](https://github.com/unagauchada/software-engineering/wiki/API)
   * Usuarios
   * Login
   * Favores
   * Creditos
-Frontend
-Coding Guidelines
+* Frontend
+* Coding Guidelines
 
 **[Requerimientos](https://github.com/unagauchada/software-engineering/wiki/Requerimientos)**
-Modelo
-Módulos
-Seguridad
-Diagrama de Clases
-Casos de Usos
-[Historias de Usuarios](https://github.com/unagauchada/software-engineering/wiki/Historias-de-Usuario)
+* Modelo
+* Módulos
+* Seguridad
+* Diagrama de Clases
+* Casos de Usos
+* [Historias de Usuarios](https://github.com/unagauchada/software-engineering/wiki/Historias-de-Usuario)
 
 **[Reuniones](https://github.com/unagauchada/software-engineering/wiki/Reuniones)**
 
