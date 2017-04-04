@@ -24,6 +24,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | Solicitante con gaucho    | Calificar al gaucho	    |
 | Solicitante con gaucho    | Cambiar de gaucho	        |
 | Gaucho            | Retirarse	                            |
+| Gaucho            | Comunicarse con solicitante           |
 | Gaucho	    | Calificar al solicitante	            |
 | Administrador	| Bloquear Usuario	                    |
 | Administrador | CRUD Categoria	                    |
