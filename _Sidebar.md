@@ -16,7 +16,7 @@
 * [[Seguridad]]
 * [[Diagrama de Clases]]
 * [[Casos de Usos]]
-* [[Historias de Usuarios]]
+* [[Historias de Usuario]]
 
 **[[Reuniones]]**
 
