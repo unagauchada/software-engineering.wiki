@@ -1,0 +1,1 @@
+Página sobre las funcionalidades y manejo de creditos
