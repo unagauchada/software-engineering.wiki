@@ -1,1 +1,1 @@
-![we develop](logo_h.png)
+![we develop](https://raw.githubusercontent.com/wiki/unagauchada/software-engineering/logo_h.png)
