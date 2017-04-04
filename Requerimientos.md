@@ -1,0 +1,1 @@
+En esta sección quedan documentados los requerimientos funcionales y no funcionales del sistema UnaGauchada
