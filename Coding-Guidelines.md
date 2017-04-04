@@ -8,3 +8,4 @@
   1. `x => x + x`
   2. `(x,y) => x + y`
   3. `<T>(x: T, y: T) => x === y`
+3. Always surround loop and conditional bodies with curly braces.
