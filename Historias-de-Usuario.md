@@ -7,13 +7,14 @@ Se identifican las siguientes posibles historias de usuarios:
 | User  	    | Solicitar contraseña	                |
 | User  	    | Buscar favores	                    |
 | User  	    | Ver Favores	                        |
+| User              | Ver un favor en particular	        |
 | User Logueado	| Cerrar session	                    |
 | User Logueado | Solicitar un favor	                |
 | User Logueado | Comprar Creditos	                    |
 | User Logueado | Preguntar en un favor	                |
 | User Logueado | Cambiar informacion personal	        |
 | User Logueado | Postularme como gaucho	            |
-| User Logueado | Ver un favor en particular	        |
+| User Logueado | Compartir favor	                    |
 | User Logueado | Reportar favor	                    |
 | Solicitante	| Responder una pregunta de mi favor    |
 | Solicitante   | Ver los gauchos	                    |
@@ -22,13 +23,11 @@ Se identifican las siguientes posibles historias de usuarios:
 | Solicitante   | Cancelar un favor	                    |
 | Solicitante   | Eliminar una pregunta	                |
 | Solicitante con gaucho    | Calificar al gaucho	    |
-| Solicitante con gaucho    | Cambiar de gaucho	        |
 | Gaucho            | Retirarse	                            |
 | Gaucho            | Comunicarse con solicitante           |
 | Gaucho	    | Calificar al solicitante	            |
 | Administrador	| Bloquear Usuario	                    |
-| Administrador | CRUD Categoria	                    |
+| Administrador | CRUMD Categoria	                    |
 | Administrador | Bloquear un Favor	                    |
-| Administrador | CRUD Usuarios	                        |
-| Administrador | CRUD Favores	                        |
+| Administrador | CRUMD Usuarios	                    |
 | Administrador | Ver Estadisticas                      |
