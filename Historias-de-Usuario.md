@@ -1,6 +1,6 @@
 Se identifican las siguientes posibles historias de usuarios:
 
-|    As a/an	|               i want to	            |
+|    As a/an	|               I want to	            |
 | ------------- |---------------------------------------|
 | User  	    | Registrarme	                        |
 | User  	    | Loguearme	                            |
