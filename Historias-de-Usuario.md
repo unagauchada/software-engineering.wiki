@@ -4,7 +4,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | ------------- |---------------------------------------|
 | User  	    | Registrarme	                        |
 | User  	    | Loguearme	                            |
-| User  	    | solicitar contraseña	                |
+| User  	    | Solicitar contraseña	                |
 | User  	    | Buscar favores	                    |
 | User  	    | Ver Favores	                        |
 | User Logueado	| Cerrar session	                    |
@@ -12,7 +12,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | User Logueado | Comprar Creditos	                    |
 | User Logueado | Preguntar en un favor	                |
 | User Logueado | Cambiar informacion personal	        |
-| User Logueado | postularme como gaucho	            |
+| User Logueado | Postularme como gaucho	            |
 | User Logueado | Ver un favor en particular	        |
 | User Logueado | Retirarse	                            |
 | User Logueado | Reportar favor	                    |
