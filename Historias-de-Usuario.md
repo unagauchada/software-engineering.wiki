@@ -6,7 +6,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | User  	    | Loguearme	                            |
 | User  	    | Solicitar contraseña	                |
 | User  	    | Buscar favores	                    |
-| User  	    | Ver Favores	                        |
+| User  	    | Ver listado de Favores	                        |
 | User              | Ver un favor en particular	        |
 | User Logueado	| Cerrar session	                    |
 | User Logueado | Solicitar un favor	                |
