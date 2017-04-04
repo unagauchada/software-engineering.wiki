@@ -3,9 +3,9 @@ En esta sección se especifica las partes del sistema con sus respectivas utilid
 Subsecciones de documentación:
 
 * API
-  * Usuarios
-  * Login
-  * Favores
-  * Creditos
+..* Usuarios
+..* Login
+..* Favores
+..* Creditos
 * Frontend
 * Coding Guidelines
