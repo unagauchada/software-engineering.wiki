@@ -28,7 +28,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | Gaucho            | Comunicarse con solicitante           |
 | Gaucho	    | Calificar al solicitante	            |
 | Administrador	| Bloquear Usuario	                    |
-| Administrador | CRUMD Categoria	                    |
+| Administrador | CRUD Categoria	                    |
 | Administrador | Bloquear un Favor	                    |
-| Administrador | CRUMD Usuarios	                    |
+| Administrador | CRUD Usuarios	                    |
 | Administrador | Ver Estadisticas                      |
