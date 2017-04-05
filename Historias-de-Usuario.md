@@ -14,7 +14,6 @@ Se identifican las siguientes posibles historias de usuarios:
 | User Logueado | Preguntar en un favor	                |
 | User Logueado | Cambiar informacion personal	        |
 | User Logueado | Postularme como gaucho	            |
-| User Logueado | Compartir favor	                    |
 | User Logueado | Reportar favor	                    |
 | User Logueado | Ver perfil propio                         |
 | User Logueado | Ver perfil de otro usuario                |
