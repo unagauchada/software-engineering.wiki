@@ -1,4 +1,4 @@
-### Bienvenidos al wiki sobre la ingeniería de software para el sistema Una Gauchada!
+### Bienvenidos al wiki para el sistema Una Gauchada!
 
 La wiki se divide en cuatro partes fundamentales.
 
