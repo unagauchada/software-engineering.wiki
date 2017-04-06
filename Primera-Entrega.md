@@ -1,4 +1,4 @@
-**[Material de la Priemer Entrega]()**
+**[Material de la Primera Entrega]()**
 * [SRS](https://docs.google.com/document/d/1vlnGbJbDhRIRtSZ0HsnpjzPzkcAv4NQOXZ_T9xhiaQs/edit?usp=sharing)
 * [Entrevista 01](https://drive.google.com/open?id=1zA2CGOvpqpkWKEk66nhqFfq5jI7p27Jr3yWIv3AESHw)
 * [Entrevista 02](https://drive.google.com/open?id=1fI39aXXEbYHbRkzdCwbOCK_pgeXqlfkAadirH7lBFEg)
