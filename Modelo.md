@@ -1,6 +1,6 @@
 Esquema de la base de datos:
 
-##### RootRef : Object
+### RootRef : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
@@ -13,13 +13,13 @@ Property | Type | Required | Description
 `creditos` | Creditos | ✔ | Los movimientos sobre los creditos de los Usuarios.
 `categorias` | Categorias | ✔ | Las categorias que un usuario puede tener, dado sus creditos.
 
-##### Users : Object
+### Users : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
 `id : String` | User | ✔ | Un usuario en particular
 
-##### User : Object
+### User : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
@@ -28,7 +28,7 @@ Property | Type | Required | Description
 `fechaNacimiento` | String | ✔ | 
 `ciudad` | String | ✔ | 
 
-##### Favore : Object
+### Favore : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
@@ -37,26 +37,26 @@ Property | Type | Required | Description
 `gaucho` | String | | id postulante seleccionado
 `photo` | URL | | imagen del favor
 
-##### Postulantes : Object
+### Postulantes : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
 `id : String` | Postulante | ✔ | Postulantes para el favor de id `id`
 
-##### Postulante : Object
+### Postulante : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
 `id : String` | Boolean | ✔ | Si el usuario de id `id` es postulante
 
-##### Calificacion : Object
+### Calificacion : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
 `texto` | String | ✔ | Comentario dela calificacion
 `puntos` | Number| ✔ | puntos de calificacion
 
-##### Credito : Object
+### Credito : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
@@ -64,7 +64,7 @@ Property | Type | Required | Description
 `cantidad` | Number| ✔ | cantida de creditos movidos
 `fecha` | Date | ✔ | fecha del movimiento
 
-##### Categoria : Object
+### Categoria : Object
 
 Property | Type | Required | Description
 -------- | ---- | -------- | -----------
@@ -72,7 +72,7 @@ Property | Type | Required | Description
 `lt` | Number | | Cantidad de puntos menor al valor `lt`
 `eq` | Number | | Cantidad de puntos iguales
 
-##### Ejemplo
+### Ejemplo
 
 ```json
 {
