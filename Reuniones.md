@@ -25,4 +25,13 @@ Wiki meeting's page!
 * Comenzamos con los assets finales.
 
 **Día 6 de Abril de 2017**
-*Por Transcurrir*
+*Paro general*
+
+**Día 13 de Abril de 2017**
+*Jueves Santo*
+
+**Día 20 de Abril de 2017**
+*Se discutio sobre la metodologia de trabajo.*
+
+**Dia 24 de Abril de 2017**
+*Se subio la version 1 de las HU en el proyecto de pivotal tracker*
