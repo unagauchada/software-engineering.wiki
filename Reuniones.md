@@ -35,3 +35,7 @@ Wiki meeting's page!
 
 **Dia 24 de Abril de 2017**
 * Se subio la version 1 de las HU en el proyecto de pivotal tracker
+
+**Dia 26 de Abril de 2017**
+* Se corrigio el SRS segun las especificaciones dadas y se subio el MER (modelo de entidad-relacion).
+* Se realizo la segunda entrega
