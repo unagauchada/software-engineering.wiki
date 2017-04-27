@@ -12,6 +12,8 @@ Se identifican las siguientes posibles historias de usuarios:
 | User Logueado | Solicitar un favor	                |
 | User Logueado | Comprar Creditos	                |
 | User Logueado | Preguntar en un favor	                |
+| User Logueado | Borrar Pregunta	                |
+| User Logueado | Editar Pregunta	                |
 | User Logueado | Cambiar informacion personal	        |
 | User Logueado | Postularme como gaucho	        |
 | User Logueado | Reportar favor	                |
@@ -28,6 +30,7 @@ Se identifican las siguientes posibles historias de usuarios:
 | Gaucho	| Calificar al solicitante	        |
 | Administrador	| Bloquear Usuario	                |
 | Administrador | CRUD Categoria	                |
+| Administrador | CRUD Logros	                |
 | Administrador | Bloquear un Favor	                |
 | Administrador | CRUD Usuarios	                        |
 | Administrador | Ver Estadisticas                      |
