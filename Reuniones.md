@@ -39,3 +39,7 @@ Wiki meeting's page!
 **Dia 26 de Abril de 2017**
 * Se corrigio el SRS segun las especificaciones dadas y se subio el MER (modelo de entidad-relacion).
 * Se realizo la segunda entrega
+
+**Dia 6 de Julio de 2017**
+* Se modificaron los requerimientos del CRUD de categorias de usuario *
+* Se agrego la dependencia "Cuando fuera a quedar un hueco, la categoria que esta antes ocupa el lugar libre a menos que sea la primer categoria, en cuyo caso, el siguiente ocupara su lugar" *
