@@ -18,7 +18,7 @@
 * [[Casos de Usos]]
 * [[Historias de Usuario]]
 
-**[[Scrum-Diarios]]**
+**[[Scrum Diarios]]**
 
 **[[Entregas]]**
 * [[Primera Entrega]]
