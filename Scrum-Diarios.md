@@ -1,5 +1,3 @@
-[TOC]
-
 # Marzo 2017
 
 ## 16 de marzo de 2017
