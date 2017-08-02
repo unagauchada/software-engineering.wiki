@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/wiki/unagauchada/software-engineering/logo_h.png" height="64px" alt="we develop" style="margin: 0 auto 0 0;" />
+<img src="https://raw.githubusercontent.com/wiki/unagauchada/software-engineering/logo_h.png" height="64px" alt="we develop" />
