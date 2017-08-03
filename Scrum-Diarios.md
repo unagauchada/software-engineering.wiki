@@ -58,7 +58,7 @@
 - Se planteó un entrenamiento correferido a ES2017. Sintaxis general y transcompilers.
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Se plantearon ejemplos básicos de js es2017 y webpack. |
   |       ¿Qué se trabajó? | Se charlaron ejemplos de css y html.     |
   |             Conflictos | Diferentes enfoques de la programación estilada css. |
@@ -72,7 +72,7 @@
 - Links de interés general.
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Se propone empezar de forma separada proyectos boilerplate de react con cara. |
   |       ¿Qué se trabajó? | Se vieron cuestiones generales a la sintaxis de js. |
 
@@ -83,7 +83,7 @@
 - Se preparo el entorno firebase
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Se discutieron las app creadas individualmente |
   |       ¿Qué se trabajó? | Integración de dichas apps con react-md y firebase |
 
@@ -98,7 +98,7 @@
 - Se analizó el modelo de seguridad de firebase
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Implementación de: [#144029051](https://www.pivotaltracker.com/story/show/144029051) [#144029033](https://www.pivotaltracker.com/story/show/144029033)  [#144028851](https://www.pivotaltracker.com/story/show/144028851) |
 
 ## 25 de Mayo de 2017
@@ -113,7 +113,7 @@
 ## 29 de Mayo de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de: [#144028851](https://www.pivotaltracker.com/story/show/144028851) [#144029001](https://www.pivotaltracker.com/story/show/144029001)  [#144028919](https://www.pivotaltracker.com/story/show/144028919)  [#144029051](https://www.pivotaltracker.com/story/show/144029051)  [#144029033](https://www.pivotaltracker.com/story/show/144029033) |
 |       ¿Qué se trabajó? | Se inició: [#144028851](https://www.pivotaltracker.com/story/show/144028851)  [#144028869](https://www.pivotaltracker.com/story/show/144028869)  [#144028975](https://www.pivotaltracker.com/story/show/144028975)  [#144028919](https://www.pivotaltracker.com/story/show/144028919) |
 
@@ -132,13 +132,13 @@
 ## 8 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de: [#144028919](https://www.pivotaltracker.com/story/show/144028919)  [#144028869](https://www.pivotaltracker.com/story/show/144028869)  [#144029033](https://www.pivotaltracker.com/story/show/144029033)  [#144029051](https://www.pivotaltracker.com/story/show/144029051) |
 
 ## 12 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144028903](https://www.pivotaltracker.com/story/show/144028903) |
 |       ¿Qué se trabajó? | Se inició: [#144028919](https://www.pivotaltracker.com/story/show/144028919)  [#144028869](https://www.pivotaltracker.com/story/show/144028869)  [#144029033](https://www.pivotaltracker.com/story/show/144029033)  [#144029051](https://www.pivotaltracker.com/story/show/144029051) |
 |             Conflictos | Perfeccionamiento del algoritmo de selección para el filtrado. |
@@ -146,28 +146,28 @@
 ## 15 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144029069](https://www.pivotaltracker.com/story/show/144029069)  [#144029147](https://www.pivotaltracker.com/story/show/144029147) |
 |       ¿Qué se trabajó? | Se inició:  [#144028903](https://www.pivotaltracker.com/story/show/144028903) |
 
 ## 19 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144029093](https://www.pivotaltracker.com/story/show/144029093)  [#144029295](https://www.pivotaltracker.com/story/show/144029295) |
 |       ¿Qué se trabajó? | Se inició: [#144029069](https://www.pivotaltracker.com/story/show/144029069)  [#144029147](https://www.pivotaltracker.com/story/show/144029147) |
 
 ## 22 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144247067](https://www.pivotaltracker.com/story/show/144247067)  [#144029197](https://www.pivotaltracker.com/story/show/144029197)  [#144029179](https://www.pivotaltracker.com/story/show/144029179)  [#144029119](https://www.pivotaltracker.com/story/show/144029119) |
 |       ¿Qué se trabajó? | Se inició: [#144029093](https://www.pivotaltracker.com/story/show/144029093)  [#144029295](https://www.pivotaltracker.com/story/show/144029295) |
 
 ## 26 de Junio de 2017
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144246987](https://www.pivotaltracker.com/story/show/144246987)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029231](https://www.pivotaltracker.com/story/show/144029231) |
 |       ¿Qué se trabajó? | Se inició: [#144247067](https://www.pivotaltracker.com/story/show/144247067)  [#144029197](https://www.pivotaltracker.com/story/show/144029197)  [#144029179](https://www.pivotaltracker.com/story/show/144029179)  [#144029119](https://www.pivotaltracker.com/story/show/144029119) |
 
@@ -189,7 +189,7 @@
 * Se agrego la dependencia "Cuando fuera a quedar un hueco, la categoria que esta antes ocupa el lugar libre a menos que sea la primer categoria, en cuyo caso, el siguiente ocupara su lugar".
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Implementación de:  [#144029089](https://www.pivotaltracker.com/story/show/144029089)  [#144029127](https://www.pivotaltracker.com/story/show/144029127)  [#144029089](https://www.pivotaltracker.com/story/show/144029089)  [#144029277](https://www.pivotaltracker.com/story/show/144029277) |
   |             Conflictos | Reentendimiento de los requerimientos por un **error de elicitación** |
 
@@ -200,7 +200,7 @@
 - Se cambiaron referencias del modelo prototipado.
 
   |                      Q | A                                        |
-  | ---------------------: | ---------------------------------------- |
+  | ---------------------: | :--------------------------------------- |
   | ¿Qué se va a trabajar? | Se buscarán libererias para graficar y pilotear |
   |             Conflictos | Detección de futuros graficos en la web y falta de api de react-md |
 
@@ -209,7 +209,7 @@
 - Se opto por la liberaria [ploty](https://plot.ly/) para la generación de graficas dinámicas.
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:   [#144029127](https://www.pivotaltracker.com/story/show/144029127)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029445](https://www.pivotaltracker.com/story/show/144029445)  [#144029113](https://www.pivotaltracker.com/story/show/144029113) |
 |       ¿Qué se trabajó? | Reentendimiento de los requerimientos por un **error de elicitación |
 
@@ -223,7 +223,7 @@
 - Se re repartieron las histirias de usuarios
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación del resto de las histirias |
 |       ¿Qué se trabajó? | Inicio de: [#144029127](https://www.pivotaltracker.com/story/show/144029127)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029445](https://www.pivotaltracker.com/story/show/144029445)  [#144029113](https://www.pivotaltracker.com/story/show/144029113) |
 |             Conflictos | Reautentificacion con firebase y falta de elicitación de un requerimiento |
