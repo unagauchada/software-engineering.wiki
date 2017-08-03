@@ -226,7 +226,7 @@
 | ---------------------: | ---------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación del resto de las histirias |
 |       ¿Qué se trabajó? | Inicio de: [#144029127](https://www.pivotaltracker.com/story/show/144029127)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029241](https://www.pivotaltracker.com/story/show/144029241)  [#144029445](https://www.pivotaltracker.com/story/show/144029445)  [#144029113](https://www.pivotaltracker.com/story/show/144029113) |
-|             Conflictos | Reacuteticación con firebase y falta de elicitación de un requerimiento |
+|             Conflictos | Reautentificacion con firebase y falta de elicitación de un requerimiento |
 
 # Agosto 2017
 
