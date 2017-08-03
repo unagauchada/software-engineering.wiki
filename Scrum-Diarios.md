@@ -106,7 +106,7 @@
 - Refactoring de la db en firebase
 
 |                      Q | A                                        |
-| ---------------------: | ---------------------------------------- |
+| ---------------------: | :--------------------------------------- |
 | ¿Qué se va a trabajar? | Implementación de:  [#144028851](https://www.pivotaltracker.com/story/show/144028851)  [#144028869](https://www.pivotaltracker.com/story/show/144028869)  [#144028975](https://www.pivotaltracker.com/story/show/144028975)  [#144028919](https://www.pivotaltracker.com/story/show/144028919) |
 |       ¿Qué se trabajó? | Se inició: [#144029051](https://www.pivotaltracker.com/story/show/144029051) [#144029033](https://www.pivotaltracker.com/story/show/144029033) |
 
